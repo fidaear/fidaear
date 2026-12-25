@@ -2,7 +2,7 @@
 
 🎓 **Data Science Master’s Student** with a background in **Web Development**  
 🤖 Passionate about **Machine Learning, Data Analysis, and Practical AI Projects**  
-🎯 **Actively seeking internships or entry-level roles** in Data Science / Machine Learning  
+🎯 **Actively seeking a job or entry-level roles** in Data Science / Machine Learning  
 
 ---
 
